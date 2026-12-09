@@ -227,8 +227,7 @@ AI is used to assist with information extraction, not to make final payment appr
 
 ## Demo
 
-**Live application:** ADD_YOUR_DEPLOYED_STREAMLIT_URL
+*Live application: https://dhanush232005-smartdocs-ai-invoice-intelligence-app-ry7zq5.streamlit.app/
 
-**Demo video:** ADD_YOUR_3_TO_5_MINUTE_VIDEO_LINK
 
-**GitHub repository:** ADD_YOUR_GITHUB_REPOSITORY_URL
+*GitHub repository: https://github.com/Dhanush232005
